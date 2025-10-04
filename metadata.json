@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Observatorio Ciudadano del Agua con IA",
+  "description": "Una plataforma de IA que recibe reportes ciudadanos sobre problemas del agua (fugas, cortes, calidad), los clasifica automáticamente y los visualiza en un tablero para promover la transparencia, participación y una mejor gestión del recurso hídrico.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
